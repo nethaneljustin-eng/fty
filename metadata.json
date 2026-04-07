@@ -1,0 +1,8 @@
+{
+  "name": "MacroSnap AI",
+  "description": "An intelligent calorie and macronutrient scanner that uses Gemini AI to analyze food images and provide detailed nutritional breakdowns.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
